@@ -31,6 +31,22 @@ No case in this release falls under policy and governance. That area is represen
 | Workforce development | 4 | 4 | 0 | 0 |
 | **All** | **19** | 15 | 3 | 1 |
 
+## More views of the data
+
+All charts are built from the 19 rows in `data/cases.csv` by `scripts/build.py`.
+
+![AI use area by library type](figures/area_by_library_type.png)
+
+![Cases by library type](figures/cases_by_library_type.png)
+
+![States named in the cases](figures/cases_by_state.png)
+
+![Cases by funder](figures/cases_by_funder.png)
+
+![Cases by start year](figures/cases_by_year.png)
+
+![Dollar amounts named in sources](figures/funding_amounts.png)
+
 ## Files
 
 | File | Contents |
@@ -38,9 +54,10 @@ No case in this release falls under policy and governance. That area is represen
 | `data/cases.csv` | The dataset, one row per case |
 | `data/cases.json` | The same data as JSON, built by the script |
 | `data/references.csv` | Bibliography for all sources, with the result of each link check |
-| `figures/cases_by_area.png` | Chart of cases by area and verification status |
+| `figures/*.png` | Charts: use area, library type, states, funder, start year, area by library type, dollar amounts |
+| `figures/area_by_library_type.csv` | Counts behind the area by library type matrix |
 | `figures/summary_table.md` | The summary table above |
-| `scripts/build.py` | Rebuilds the JSON, table and chart from the CSV |
+| `scripts/build.py` | Rebuilds the JSON, table and charts from the CSV |
 
 ## Columns in `cases.csv`
 
